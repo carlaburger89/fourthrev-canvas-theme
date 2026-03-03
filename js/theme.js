@@ -1,3 +1,13 @@
+/* =====================================
+   WCAG / Accessibility Helpers
+   Keep any DOM changes minimal and defensive.
+===================================== */
+
+(function () {
+  "use strict";
+  // Placeholder for future a11y helpers.
+  // Intentionally empty for now.
+})();
 // --- H5P Iframe Resizer ---
 // Loads the H5P resizer script for responsive H5P content.
 function h5pIframeHeight() {
