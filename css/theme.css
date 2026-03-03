@@ -720,6 +720,21 @@ margin: 5px 0 10px;}
     font-size: 16px;
     line-height: 1.6;
 }
+/* =====================================
+   WCAG FIXES (Scoped)
+   Only add accessibility-related overrides below.
+   Keep selectors as narrow as possible.
+===================================== */
 
+/* WCAG: Visible focus indicators for keyboard users */
+:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 2px;
+}
+
+/* Prevent double focus styles where Canvas already provides one */
+:focus:not(:focus-visible) {
+  outline: none;
+}
 
 
